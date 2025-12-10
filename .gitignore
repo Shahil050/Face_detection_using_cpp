@@ -1,0 +1,7 @@
+.idea
+cmpvision/*
+cmake-build-debug/*
+cmake-build-debug
+.txt
+.xml
+Source_Files/Chapter1.cpp
